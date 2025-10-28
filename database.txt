@@ -1,0 +1,6 @@
+fiersabesari_2019_1,2019,fiersa besari,gramedia,arah langkah
+jeffbezos_2025_1,2025,jeff bezos,bloomberg,im a businessman
+warrenbuffet_2022_1,2022,warren buffet,bloomberg,billionaire
+billgates_2015_1,2015,bill gates,harvard,how to build microsoft
+tereliye_2019_1,2019,tere liye,gramedia,bulan
+pramoedya_2008_1,2008,pramoedya,media kita,bumi manusia
